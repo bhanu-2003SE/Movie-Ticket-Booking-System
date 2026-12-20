@@ -1,7 +1,23 @@
-Technology Stack: Built using C# and .NET Framework for Windows desktop environments.
+# 🎬 Movie Ticket Booking System
 
-UI Components: Interactive Windows Forms (WinForms) for seamless user and admin workflows.
+Desktop application for viewing showtimes, selecting seats, and managing movie ticket bookings.
 
-Serverless Storage: Utilizes XML files for robust data storage, handling movie schedules, seat availability, and user bookings without requiring SQL servers.
+## 📸 Screenshots
+| Booking Screen | Seat Selection |
+| :---: | :---: |
+| ![Booking](./assets/booking.png) | ![Seats](./assets/seats.png) |
 
-Core Functionalities: Full CRUD operations for ticket booking, real-time ticket availability updates, and basic user/admin roles.
+## ✨ Features
+- Movie & showtime listing
+- Seat reservation & booking summary
+- Local XML-based data persistence
+
+## 🛠️ Tech Stack
+- Language: C# (.NET / Windows Desktop)
+- Storage: XML
+
+## 🚀 Setup
+1. Clone the repository:
+   `git clone https://github.com/bhanu-2003SE/Movie-Ticket-Booking-System.git`
+2. Open the solution in **Visual Studio**.
+3. Build and run.
